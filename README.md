@@ -29,8 +29,8 @@ pip install windows-curses
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/terminal-solar-system.git
-cd terminal-solar-system
+git clone https://github.com/thecodingpanda010606/solar-system-simulation.git
+cd solar-system-simulation
 ```
 
 Run the simulation:
