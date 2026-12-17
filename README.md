@@ -4,7 +4,7 @@ A solar system simulation built entirely in **Python**, running directly inside 
 
 ## 🎬 Demo Video
 
-![Demo Video](./"solar system simulation gif.gif")
+![Demo Video](./solar%20system%20simulation%20gif.gif)
 
 ## 🚀 About
 
